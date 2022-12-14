@@ -1,7 +1,6 @@
 |SL.NO |PROJECT        | WORKING   |H\W COMPONENT   |MECHANISM       | NAME                   |LINK                          |
 |------|---------------|-----------|----------------|----------------|------------------------|------------------------------|                     
-| 1    |SQUARE MACHINE |TEACHES    | ROLLER, MOTOR  | MECHANICAL     | SHIVAPUTRA             |  htts:||youtu.be|dJBYjD4TWKU |
-|------|---------------|-----------|----------------|----------------|------------------------|------------------------------| 
-|   2  |  AUTO BOARD   |  CLEANS   | ROLLER,SEUPSAR |   ELECTRICAL   |    SHIVAPUTRA          |  htts:||youtu.be|bvh4u4ZNDPU |
-|      |  CLEANER      |  BOARD    |                |                |                        |                              |
-|------|---------------|-----------|----------------|----------------|------------------------|------------------------------| 
+| 1 .   |SQUARE MACHINE |TEACHES SQUARE   | ROLLER, MOTOR  | MECHANICAL     | SHIVAPUTRA    |https://youtu.be/dJBYjD4TwKU |
+| 2.   |  AUTO BOARD  CLEANER  |  CLEANS BOARD  | ROLLER,SEUPSAR |   ELECTRICAL   |    SHIVAPUTRA |https://youtu.be/bvh4y4ZNDPU|
+ 
+
