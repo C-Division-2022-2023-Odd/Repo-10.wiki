@@ -1,0 +1,1 @@
+Design a semi-automatic colour teaching machine which is able to do accurate and should be portable and user-friendly
