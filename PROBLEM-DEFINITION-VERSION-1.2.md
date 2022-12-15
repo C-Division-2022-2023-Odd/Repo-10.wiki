@@ -1,0 +1,2 @@
+Design a semi-automatic colour teaching machine, which is able to do accurate calculation, it should be portable and user-friendly. Machine must be exceed 
+the volume of 2 cubic feets , should be able to display 1 colour per min ,budget to build should not exceed Rs 3000 and it should work for 2 hrs continuously
