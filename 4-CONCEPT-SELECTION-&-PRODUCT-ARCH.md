@@ -1,5 +1,5 @@
 # 4.1 Prioritized objective
-|Objectives|Weight|
+|Objectives| Weight|
 |----------|------|
 |Usage of standard parts|7|
 |Semi automatic|6|
@@ -7,7 +7,7 @@
 |Easy to Use|6|
 |Cost|5|
 
-## 4.2 Pugh Chart
+# 4.2 Pugh Chart
 |Design Objectives| Weight| Design 1| Design 2|Design 3|Design 4|
 |-----------------|-------|---------|---------|--------|--------|
 |Usage of standard parts|7|++|+|Datum|+|
@@ -19,7 +19,7 @@
 |Score(-)| |6|11|0|6|
 |Total| |32|4|0|26|
 
-### 4.3 Justification 
+# 4.3 Justification 
 Design 1
 |Objective| Score Allocated| Justification for the score|
 |---------|----------------|----------------------------|
@@ -29,4 +29,31 @@ Design 1
 |Easy to Use|+|easy to use as compared to datum |
 |Cost|++| the expensive are very low as compared to datum|
  
-Design
+Design 2
+|Objective| Score Allocated| Justification for the score|
+|---------|----------------|----------------------------|
+|Usage of standard parts|+| standard parts are used as compared to datum|
+|Semi automatic|0|semi-automatic as  datum|  
+|Portability|+|easy to move as compared to datum| 
+|Easy to Use|-|not easy to use as compared to datum |
+|Cost|-| the expensive are high as compared to datum|
+
+Design 3
+|Objective| Score Allocated| Justification for the score|
+|---------|----------------|----------------------------|
+|Usage of standard parts| DATUM| As reference|
+|Semi automatic| DATUM| As reference|  
+|Portability | DATUM |As reference| 
+|Easy to Use| DATUM  |As reference|
+|Cost| DATUM| As reference|
+
+Design 4
+|Objective| Score Allocated| Justification for the score|
+|---------|----------------|----------------------------|
+|Usage of standard parts|+| standard parts are used as compared to datum|
+|Semi automatic|-|it is not semi-automatic as compared to datum|  
+|Portability|+|easy to move as compared to datum| 
+|Easy to Use|++| more easy to use as compared to datum |
+|Cost|+| the expensive are  low as compared to datum|
+
+# 4.4 Selected Design
