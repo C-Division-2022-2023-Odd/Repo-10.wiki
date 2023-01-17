@@ -69,7 +69,26 @@ Design 4
 |Start button unit|
 |Displaying colour unit|
 |Colour identification unit|
-|Task completion|       
+     
+
+# 4.7 Interaction details
+ |Start button unit| With displaying colour unit| With colur identification unit|
+ |-----------------|----------------------------|-------------------------------|
+ |Material interaction|yes|yes|
+ |data interaction|no|no|
+ |spatial interaction|no|no|
+
+|displaying colour unit| with start button unit| With With colur identification unit|
+|----------------------|-----------------------|------------------------------------|
+ |Material interaction|yes|no|
+ |data interaction|no|yes|
+ |spatial interaction|no|yes|
+
+|colour identification unit| With start button| With colour displaying unit |
+|--------------------------|------------------|-----------------------------|
+ |Material interaction|yes|no|
+ |data interaction|no|yes|
+ |spatial interaction|no|yes|
 
  
 
