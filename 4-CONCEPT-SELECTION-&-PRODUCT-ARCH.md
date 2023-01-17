@@ -59,4 +59,19 @@ Design 4
 # 4.4 Selected Design
 ![concept 5](https://user-images.githubusercontent.com/119524576/212715878-7b5b72fc-a939-47f1-ba15-e46cb5eaebba.jpg)
 
-#4.5 Function Tree clustring
+# 4.5 Function Tree clustering
+![image](https://user-images.githubusercontent.com/119524576/212716902-2f89e2c8-320e-44de-9d01-5647f0255f03.png)
+
+# 4.6 Subsystems
+ 
+|Subsystems|
+|----------|
+|Start button unit|
+|Displaying colour unit|
+|Colour identification unit|
+|Task completion|       
+
+ 
+
+
+
