@@ -1,0 +1,42 @@
+Rack
+Mass of body(m) = 0.145 Kg
+
+Length=23cm
+
+Acceleration due to gravity(g) = 9.8 m/s^2
+
+μ = 0.45
+
+F = m * g
+
+F = 0.145 * 9.8
+
+F = 1.421 N
+
+Now considering friction
+
+f = mg * μ
+
+f = 1.421 * 0.45
+
+f =0.639 N
+
+Now Torque : T = f * (D/2)
+
+T = 0.639 * (0.075/2)
+
+T = 0.0239 Kg-m
+
+T = 0.0239* (100/9.8)
+
+T = 0.241 Kg-cm
+
+Considering Factor Of safety i.e. FOS = 1.3
+
+Final Torque = T * FOS
+
+Final Torque = 0.241 * 1.3
+
+∴ Final Torque = 0.31 Kg-cm @ 12V
+
+∴ By comparing with table of specification for 0.241 Kg-cm Rated Torque , We need Stepper Motor.
