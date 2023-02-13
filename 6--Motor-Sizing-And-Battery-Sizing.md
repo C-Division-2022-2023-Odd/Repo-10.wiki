@@ -1,3 +1,6 @@
+# MOTOR SIZING
+
+
 Rack:
 
 Mass of body(m) = 0.25 Kg
