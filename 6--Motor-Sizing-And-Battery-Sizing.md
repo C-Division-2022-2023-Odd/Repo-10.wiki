@@ -37,7 +37,7 @@ T = 0.4218 Kg-cm
 
 Pinion:
 
-Mass of body(m) = 0.145 Kg
+Mass of body(m) = 0.153 Kg
 
 Diameter=0.4cm
 
@@ -47,17 +47,17 @@ Acceleration due to gravity(g) = 9.8 m/s^2
 
 F = m * g
 
-F = 0.145 * 9.8
+F = 0.153 * 9.8
 
-F = 1.421 N
+F = 1.4994 N
 
 Now considering friction
 
 f = mg * μ
 
-f = 1.421 * 0.45
+f = 1.4994 * 0.45
 
-f =0.639 N
+f =0.6747N
 
 Now Torque : T = f * (D/2)
 
