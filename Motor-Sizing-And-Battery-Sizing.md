@@ -1,6 +1,6 @@
 Rack:
 
-Mass of body(m) = 0.145 Kg
+Mass of body(m) = 0.25 Kg
 
 Length=23cm
 
@@ -10,17 +10,17 @@ Acceleration due to gravity(g) = 9.8 m/s^2
 
 F = m * g
 
-F = 0.145 * 9.8
+F = 0.25 * 9.8
 
-F = 1.421 N
+F = 2.45 N
 
 Now considering friction
 
 f = mg * μ
 
-f = 1.421 * 0.45
+f = 2.45 * 0.45
 
-f =0.639 N
+f =1.1025 N
 
 Now Torque : T = f * (D/2)
 
