@@ -77,3 +77,18 @@ Final Torque = 0.241 * 1.3
 ∴ Final Torque = 0.31 Kg-cm @ 12V
 
 ∴ By comparing with table of specification for 0.241 Kg-cm Rated Torque , We need Stepper Motor.
+
+# BATTERY SIZING
+|SL.NO|COMPONENT|QUANTITY|LOAD CAPACITY|
+|-----|---------|--------|-------------|
+|01|STEPPER MOTOR|01|500|
+|02|AURDINO MEGA|01|40|
+  
+
+TOTAL CURRENT = CURRENT OF STEPPER MOTOR+AUDINO BOARD
+              =    500                   +40
+TOTAL CURRENT =      540
+MULTIPLY BY SAFETY FACTOR =540*1.2
+                           = 648
+
+TOTAL CURRENT =648 mA
