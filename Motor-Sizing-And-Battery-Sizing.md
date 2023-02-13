@@ -1,4 +1,5 @@
-Rack
+Rack:
+
 Mass of body(m) = 0.145 Kg
 
 Length=23cm
