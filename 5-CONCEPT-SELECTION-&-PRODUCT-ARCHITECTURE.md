@@ -1,4 +1,4 @@
-# 4.1 Prioritized objective
+# 5.1 Prioritized objective
 |Objectives| Weight|
 |----------|------|
 |Usage of standard parts|7|
@@ -7,7 +7,7 @@
 |Easy to Use|6|
 |Cost|5|
 
-# 4.2 Pugh Chart
+# 5.2 Pugh Chart
 |Design Objectives| Weight| Design 1| Design 2|Design 3|Design 4|
 |-----------------|-------|---------|---------|--------|--------|
 |Usage of standard parts|7|++|+|Datum|+|
@@ -19,7 +19,7 @@
 |Score(-)| |6|11|0|6|
 |Total| |32|4|0|26|
 
-# 4.3 Justification 
+# 5.3 Justification 
 Design 1
 |Objective| Score Allocated| Justification for the score|
 |---------|----------------|----------------------------|
@@ -56,13 +56,13 @@ Design 4
 |Easy to Use|++| more easy to use as compared to datum |
 |Cost|+| the expensive are  low as compared to datum|
 
-# 4.4 Selected Design
+# 5.4 Selected Design
 ![concept 5](https://user-images.githubusercontent.com/119524576/212715878-7b5b72fc-a939-47f1-ba15-e46cb5eaebba.jpg)
 
-# 4.5 Function Tree clustering
+# 5.5 Function Tree clustering
 ![image](https://user-images.githubusercontent.com/119524576/212716902-2f89e2c8-320e-44de-9d01-5647f0255f03.png)
 
-# 4.6 Subsystems
+# 5.6 Subsystems
  
 |Subsystems|
 |----------|
@@ -71,7 +71,7 @@ Design 4
 |Colour identification unit|
      
 
-# 4.7 Interaction details
+# 5.7 Interaction details
  |Start button unit| With displaying colour unit| With colur identification unit|
  |-----------------|----------------------------|-------------------------------|
  |Material interaction|yes|yes|
